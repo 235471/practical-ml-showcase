@@ -1,0 +1,31 @@
+# Python caches
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+
+# Virtual environments
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+
+# Tool caches
+**/.pytest_cache/
+**/.ruff_cache/
+**/.mypy_cache/
+**/.ipynb_checkpoints/
+
+# Environment and local secrets
+.env
+.env.*
+**/.streamlit/secrets.toml
+
+# Packaging and build outputs
+**/build/
+**/dist/
+**/*.egg-info/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
